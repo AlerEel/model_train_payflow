@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Training artifacts (regenerate locally)
+models/
+saved_classifiers/
+saved_finetuned_models/
+classifier_benchmark*.csv
+emb_db_*.sqlite
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Secrets
+.env
+.env.*
